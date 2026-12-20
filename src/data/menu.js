@@ -13,57 +13,73 @@ const menu = [
     items: [
       {
         id: 1,
-        name: "Margherita",
-        description: "...",
+        name: "Marguerite",
+        description: "Tomate, Fromage",
         price: 
         {
-            small:400,
-            medium:600,
-            mega:1200
+            
+            Normal:400,
+            méga:1200
         }
       },
       {
         id: 2,
-        name: "Chicken",
-        description: "...",
+        name: "Napolitaine",
+        description: "Tomate, Cȃpre, Anchois, Poivron, Fromage",
         price: 
         {
-            small:600,
-            medium:800,
-            mega:1500
+            normal:500, 
+            méga:1400
         }
       },
       {
         id: 3,
-        name: "Meat",
-        description: "...",
+        name: "Spécial Poulet",
+        description: "Tomate, Poulet, Fromage",
         price: 
         {
-            small:600,
-            medium:800,
-            mega:1500
+            normal:600, 
+            méga:1700
         }
       },
       {
         id: 4,
-        name: "4 Seasons",
-        description: "...",
+        name: "Spécial Viande",
+        description: "Tomate, Viande, Fromage",
         price: 
         {
-            small:800,
-            medium:1000,
-            mega:2000
+            normal:600, 
+            méga:1700
         }
       },
       {
         id: 5,
-        name: "Mix",
-        description: "...",
+        name: "Isabelle",
+        description: "Tomate, Thon, Fromage",
         price: 
         {
-            small:700,
-            medium:900,
-            mega:1800
+            normal:600, 
+            méga:1700
+        }
+      },
+      {
+        id: 6,
+        name: "Végétarienne",
+        description: "Tomate, Champignon, Poivron, Oignon, Aubergine, Maïs, Fromage",
+        price: 
+        {
+            normal:650, 
+            méga:1700
+        }
+      },
+      {
+        id: 7,
+        name: "Pepperoni",
+        description: "Tomate, Saucisse, Peppironi, Fromage",
+        price: 
+        {
+            normal:700, 
+            méga:1900
         }
       },
     ]
@@ -75,8 +91,8 @@ const menu = [
     items: [
       {
         id: 1,
-        name: "Classic",
-        description: "...",
+        name: "Tartare",
+        description: "100g Steack Haché, Salade, Tomate, Gouda, Oignons Cru, Sauce Tartare",
         price: 
         {
             medium:350,
@@ -84,8 +100,8 @@ const menu = [
       },
       {
         id: 2,
-        name: "BBQ",
-        description: "...",
+        name: "Classic",
+        description: "100g Steack Haché, Salade, Tomate, Gouda, Sauce Tartare",
         price: 
         {
             medium:350,
@@ -93,17 +109,35 @@ const menu = [
       },
       {
         id: 3,
-        name: "Chicken",
-        description: "...",
+        name: "Foreste",
+        description: "100g Steack Haché, Salade mpignon, Oignon Caramélisé",
         price: 
         {
-            medium:400,
+            medium:350,
         }
       },
       {
         id: 4,
-        name: "Indian",
-        description: "...",
+        name: "Le BBQ",
+        description: "100g Steack Haché, Salade, Tomate, Gouda, Sauce Barbecue",
+        price: 
+        {
+            medium:350,
+        }
+      },
+      {
+        id: 5,
+        name: "Orientale",
+        description: "100g Steack Haché, Salade, Tomate, Gouda, Sauce à L'ail ",
+        price: 
+        {
+            medium:350,
+        }
+      },
+      {
+        id: 6,
+        name: "Chicken",
+        description: "Poulet Haché, Salade, Tomate, Fromage, Sauce Curry ",
         price: 
         {
             medium:350,
@@ -113,30 +147,49 @@ const menu = [
   },
   {
     id: 3,
-    name: "Shawarma" ,
+    name: "Sandwiche" ,
     image: ShawarmaImage,
     items: [
       {
         id: 1,
-        name: "Kiri",
-        description: "...",
+        name: "Chawarma avec Kiri",
+        description: " ",
         price: 
         {
-            medium:350,
-            big:500
+            normal:350,
+            big:600
         }
       },
       {
         id: 2,
-        name: "Chicken",
-        description: "...",
+        name: "Chiche Taouk",
+        description: " ",
         price: 
         {
-            medium:350,
-            big:400
+            normal:350,
+            big:600
         }
       },
-      
+      {
+        id: 3,
+        name: "Kebab",
+        description: " ",
+        price: 
+        {
+            normal:350,
+            big:600
+        }
+      },
+      {
+        id: 4,
+        name: "Fajitas",
+        description: " ",
+        price: 
+        {
+            normal:350,
+            big:600
+        }
+      },
     ]
   },
   {
@@ -146,46 +199,62 @@ const menu = [
     items: [
       {
         id: 1,
-        name: "Indian",
-        description: "...",
+        name: "Poulet",
+        description: " ",
         price: 
         {
-            medium:550,
-            big:750,
-            mega:1800
+            M:500,
+            L:700,
+            XL:1000,
+            Giga:3000
         }
       },
       {
         id: 2,
-        name: "Chicken",
-        description: "...",
+        name: "Chawarma",
+        description: " ",
         price: 
         {
-            medium:550,
-            big:750,
-            mega:1800
+            M:500,
+            L:700,
+            XL:1000,
+            Giga:3000
         }
       },
       {
         id: 3,
-        name: "Meat",
-        description: "...",
+        name: "Crispy",
+        description: " ",
         price: 
         {
-            medium:550,
-            big:750,
-            mega:1800
+            M:550,
+            L:700,
+            XL:1000,
+            Giga:3500
         }
       },
       {
         id: 4,
-        name: "Mix",
-        description: "...",
+        name: "Viande",
+        description: " ",
         price: 
         {
-            medium:600,
-            big:900,
-            mega:2000
+            M:650,
+            L:850,
+            XL:1100,
+            Giga:3500
+        }
+      },
+      {
+        id: 5,
+        name: "Mixte",
+        description: " ",
+        price: 
+        {
+            M:650,
+            L:850,
+            XL:1100,
+            Giga:3500
         }
       },
     ]
