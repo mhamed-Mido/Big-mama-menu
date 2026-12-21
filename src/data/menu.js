@@ -123,7 +123,49 @@ const menu = [
         }
       },
 
-    ]
+    ],
+    supplements: [
+    {
+      id:1,
+      name: "Crème Fraiche",
+      price: {
+        normal: 100,
+        méga: 200
+      }
+    },
+    {
+      id:2,
+      name: "Thon, Viande, Poulet, Chompignon",
+      price: {
+        normal: 200,
+        méga: 400
+      }
+    },
+    {
+      id:3,
+      name: "Camembert, Gruyère, Fromage Rouge",
+      price: {
+        normal: 200,
+        méga: 400
+      }
+    },
+    {
+      id:4,
+      name: "Fruit De Mer",
+      price: {
+        normal: 400,
+        méga: 600
+      }
+    },
+    {
+      id:5,
+      name: "Pȃte fondante à base de fromage",
+      price: {
+        normal: 0,
+        méga: 0,
+      }
+    },
+  ]
   },
   {
     id: 2,
@@ -185,6 +227,7 @@ const menu = [
         }
       },
     ]
+
   },
   {
     id: 3,
@@ -231,7 +274,17 @@ const menu = [
             big:600
         }
       },
-    ]
+    ],
+    supplements: [
+    {
+      id:1,
+      name: "Supplément",
+      price: {
+        normal: 150,
+        méga: 200
+      }
+    },
+  ]
   },
   {
     id: 4,
@@ -298,7 +351,19 @@ const menu = [
             Giga:3500
         }
       },
-    ]
+    ],
+    supplements: [
+    {
+      id:1,
+      name: "Supplément Gratiné",
+      price: {
+        M: 150,
+        L: 200,
+        XL: 250,
+        Giga: 0,
+      }
+    },
+  ]
   }
 ];
 
