@@ -82,6 +82,47 @@ const menu = [
             méga:1900
         }
       },
+      {
+        id: 8,
+        name: "Vénitienne",
+        description: "Crème Fraiche, Poulet , camembert, Fromage",
+        price: 
+        {
+            normal:700, 
+            méga:1900
+        }
+      },
+      {
+        id: 9,
+        name: "Fumato",
+        description: "Crème Fraiche, Poulet Fumé, camembert, Fromage",
+        price: 
+        {
+            normal:700, 
+            méga:1900
+        }
+      },
+      {
+        id: 10,
+        name: "Orientale",
+        description: "Tomate, Chompignon, Poulet, Viande Hachée, Fromage",
+        price: 
+        {
+            normal:800, 
+            méga:2000
+        }
+      },
+      {
+        id: 11,
+        name: "Fermière",
+        description: "Crème Fraiche, Poulet, Campignon, Viande, Fromage",
+        price: 
+        {
+            normal:800, 
+            méga:2000
+        }
+      },
+
     ]
   },
   {
